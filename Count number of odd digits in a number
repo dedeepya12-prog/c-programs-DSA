@@ -1,0 +1,28 @@
+#include<bits/stdc++.h>
+using namespace std;
+ int countOddDigits(int n)
+{
+    int count = 0, d;
+
+    while(n > 0)
+    {
+        d = n % 10;
+
+        if(d % 2 != 0)
+        {
+            count++;
+        }
+
+        n = n / 10;
+    }
+
+    return count;
+}
+ int main()
+ {
+     int n,val;
+     cin>>n;
+     val = countOddDigits(n);
+     cout<<"Total Digits: "<<val<<endl;
+     return 0;
+ }
