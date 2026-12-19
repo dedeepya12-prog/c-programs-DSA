@@ -1,0 +1,22 @@
+#include<bits/stdc++.h>
+using namespace std;
+long long fact(int n)
+{
+    long long result = 1;
+
+    while(n > 0)
+    {
+        result *= n;
+        n--;
+    }
+
+    return result;
+}
+int main()
+ {
+     long long n,val;
+     cin>>n;
+     val = fact(n);
+     cout<<"fac val: "<<val<<endl;
+     return 0;
+ }
