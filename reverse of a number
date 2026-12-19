@@ -1,0 +1,22 @@
+#include<bits/stdc++.h>
+using namespace std;
+ int reverse(int n)
+{
+    int rev = 0, d;
+    while(n > 0)
+    {
+        d=n%10;
+        rev=rev*10+d;
+        n=n/10;
+    }
+
+    return rev;
+}
+ int main()
+ {
+     int n,val;
+     cin>>n;
+     val = reverse(n);
+     cout<<"RFeverse val: "<<val<<endl;
+     return 0;
+ }
