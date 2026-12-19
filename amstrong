@@ -1,0 +1,49 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+bool armstrong(int n)
+{
+    if(n < 0)
+        return false;
+
+    int count=0, d=0, temp;
+    long long sum=0;
+
+    temp=n;
+
+    while(n>0)
+    {
+        count++;
+        n=n/10;
+    }
+
+    n=temp;
+
+    while(n>0)
+    {
+        d=n%10;
+        sum=sum+pow(d,count);
+        n=n/10;
+    }
+
+    return temp==sum;
+}
+
+int main()
+{
+    int n;
+    cin>>n;
+
+    bool val=armstrong(n);
+
+    if(val)
+    {
+        cout<<"Armstrong"<<endl;
+    }
+    else
+    {
+        cout<<"Not Armstrong"<<endl;
+    }
+
+    return 0;
+}
