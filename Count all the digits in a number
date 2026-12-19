@@ -1,0 +1,21 @@
+#include<bits/stdc++.h>
+using namespace std;
+ int countDigits(int n)
+{
+    int count = 0;
+    do
+    {
+        count++;
+        n = n / 10;
+    } while(n != 0);
+
+    return count;
+}
+ int main()
+ {
+     int n,val;
+     cin>>n;
+     val = countDigits(n);
+     cout<<"Total Digits: "<<val<<endl;
+     return 0;
+ }
